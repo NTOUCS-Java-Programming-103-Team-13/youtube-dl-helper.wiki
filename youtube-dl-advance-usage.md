@@ -2,7 +2,7 @@
 youtube-dl 的進階用法
 
 ## 以 [JSON 資料結構](http://www.json.org)印出媒體的資料(--dump-json)
-```
+```json
 {
     "display_id": "iAy0tG56ZYg",
     "upload_date": "20141126",
